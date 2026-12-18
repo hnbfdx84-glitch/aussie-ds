@@ -43,7 +43,7 @@ function isApiResult(value: unknown): value is ApiResult {
 }
 
 const request: AxiosInstance = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || '/ds',
+  baseURL: import.meta.env.VITE_API_BASE_URL +'/ds',
   timeout: 120000,
   headers: {
     'Content-Type': 'application/json',

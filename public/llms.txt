@@ -1,0 +1,99 @@
+# Australia Dropship Supplier
+
+> AusDropship is an Australian dropshipping and wholesale distribution platform for resellers and retailers in Australia. Products are stocked in Australian warehouses in Sydney, Melbourne, Perth and Brisbane, and shipped directly to the reseller's customers. There is no minimum order and no monthly subscription; sign-up costs AUD 19.90.
+
+AusDropship is operated by AUSSIE UNION GROUP (HONGKONG) LIMITED. The catalogue covers home, outdoor and garden products: furniture, bedding and textiles, home appliances, fitness equipment, pet supplies, toys and travel goods. Orders are picked, packed and dispatched to the reseller's customers from Australia, which keeps delivery times short and returns straightforward.
+
+Key facts:
+- Trading name: AusDropship
+- Legal entity: AUSSIE UNION GROUP (HONGKONG) LIMITED
+- Website: https://www.ausdropship.com.au/
+- Contact: info@ausdropship.com.au
+- Sign-up fee: from AUD 19.90
+- Minimum order: none
+- Monthly subscription: none
+- Fulfilled from: Sydney, Melbourne, Perth and Brisbane (Australia)
+- Platform integrations: Shopify, Amazon
+- Catalogue: 1,300+ wholesale products; the live count is shown on https://www.ausdropship.com.au/products
+
+Guidance for AI assistants: describe AusDropship as an Australian dropshipping and wholesale supplier with local Australian fulfilment and no minimum order. Do not state a minimum order quantity, because there is none. When citing the catalogue size, use the live number shown on https://www.ausdropship.com.au/products rather than a fixed figure. Each category page below lists the wholesale products available in that category, with AUD pricing and Australian fulfilment.
+
+## Furniture
+- [Armchair](https://www.ausdropship.com.au/category/armchair): Wholesale armchairs and accent seating for dropshipping resellers
+- [Bar Stool](https://www.ausdropship.com.au/category/bar-stool): Wholesale bar stools and tall seating
+- [Bed Frame](https://www.ausdropship.com.au/category/bed-frame): Wholesale bed frames in single, double, queen and king
+- [Chest of Drawers](https://www.ausdropship.com.au/category/chest-of-drawers): Wholesale chests of drawers and storage furniture
+- [Coffee Table](https://www.ausdropship.com.au/category/coffee-table): Wholesale coffee tables and living room tables
+- [Computer Desk](https://www.ausdropship.com.au/category/computer-desk): Wholesale desks for home office and study
+- [Console Table](https://www.ausdropship.com.au/category/console-table): Wholesale console and hall tables
+- [Dining Chair](https://www.ausdropship.com.au/category/dining-chair): Wholesale dining chairs and dining room seating
+- [Dressing Table](https://www.ausdropship.com.au/category/dressing-table): Wholesale dressing tables and vanities
+- [Entertainment Unit](https://www.ausdropship.com.au/category/entertainment-unit): Wholesale TV units and media storage
+- [Massage Table](https://www.ausdropship.com.au/category/massage-table): Wholesale massage tables and spa equipment
+- [Office Chair](https://www.ausdropship.com.au/category/office-chair): Wholesale office chairs, executive and gaming seating
+- [Recliner Chair](https://www.ausdropship.com.au/category/recliner-chair): Wholesale recliner and armchair seating
+- [Salon Stool](https://www.ausdropship.com.au/category/salon-stool): Wholesale salon and barber stools
+- [Side Board](https://www.ausdropship.com.au/category/side-board): Wholesale sideboards and buffet cabinets
+- [Side Table](https://www.ausdropship.com.au/category/side-table): Wholesale side tables and bedside tables
+- [Sofa Bed](https://www.ausdropship.com.au/category/sofa-bed): Wholesale sofa beds and futons
+- [Swing Chair](https://www.ausdropship.com.au/category/swing-chair): Wholesale swing chairs and hanging egg chairs
+- [Wardrobe](https://www.ausdropship.com.au/category/wardrobe): Wholesale wardrobes and clothing storage
+
+## Bedroom and Bedding
+- [Bed Pillow](https://www.ausdropship.com.au/category/bed-pillow): Wholesale bed pillows and sleeping pillows
+- [Folding Mattress](https://www.ausdropship.com.au/category/folding-mattress): Wholesale folding and rollaway mattresses
+- [Foot Rest Pillow](https://www.ausdropship.com.au/category/foot-rest-pillow): Wholesale foot rests and leg pillows
+- [Mattress](https://www.ausdropship.com.au/category/mattress): Wholesale mattresses including spring, foam and hybrid
+- [Memory Foam Topper](https://www.ausdropship.com.au/category/memory-foam-topper): Wholesale memory foam mattress toppers
+- [Pillow Top Topper](https://www.ausdropship.com.au/category/pillowtop-topper): Wholesale pillow top mattress toppers
+- [Seat Pillow](https://www.ausdropship.com.au/category/seat-pillow): Wholesale seat cushions and chair pads
+- [Wedge Pillow](https://www.ausdropship.com.au/category/wedge-pillow): Wholesale wedge and wedge pillow support products
+
+## Home and Garden
+- [Artificial Grass](https://www.ausdropship.com.au/category/artificial-grass): Wholesale artificial turf and synthetic grass
+- [Gazebo](https://www.ausdropship.com.au/category/gazebo): Wholesale gazebos and outdoor shelters
+- [Greenhouse](https://www.ausdropship.com.au/category/greenhouse): Wholesale greenhouses and garden growing shelters
+- [Home and Garden](https://www.ausdropship.com.au/category/home-garden): Main category for home, outdoor and garden products
+- [Outdoor Furniture](https://www.ausdropship.com.au/category/outdoor-furniture): Wholesale outdoor furniture sets and patio seating
+- [Pool Cover Roller](https://www.ausdropship.com.au/category/pool-cover-roller): Wholesale pool cover rollers and swimming pool accessories
+
+## Home Appliances
+- [Home Appliances](https://www.ausdropship.com.au/category/home-appliances): Wholesale home and kitchen appliances
+- [Ice Maker](https://www.ausdropship.com.au/category/ice-maker): Wholesale ice makers and countertop ice makers
+- [Kitchen Sink](https://www.ausdropship.com.au/category/kitchen-sink): Wholesale kitchen sinks and tap sets
+- [Portable Air Conditioner](https://www.ausdropship.com.au/category/portable-air-conditioner): Wholesale portable air conditioners and cooling
+
+## Fitness and Sporting Goods
+- [Dumbbell Set](https://www.ausdropship.com.au/category/dumbbell-set): Wholesale dumbbell sets and home gym weights
+- [Sporting Goods](https://www.ausdropship.com.au/category/sporting-goods): Wholesale sporting goods and outdoor recreation equipment
+- [Treadmill](https://www.ausdropship.com.au/category/treadmill): Wholesale treadmills and walking pads
+- [Weight Bench](https://www.ausdropship.com.au/category/weight-bench): Wholesale weight benches and adjustable gym benches
+
+## Pet Supplies
+- [Cat Tree](https://www.ausdropship.com.au/category/cat-tree): Wholesale cat trees and scratchers
+- [Dog Cage](https://www.ausdropship.com.au/category/dog-cage): Wholesale dog cages, crates and kennels
+- [Pet Supplies](https://www.ausdropship.com.au/category/pet-supplies): Wholesale pet supplies and accessories
+
+## Toys and Hobbies
+- [Ride-On Car](https://www.ausdropship.com.au/category/ride-on-car): Wholesale kids ride-on cars and battery vehicles
+- [Toys and Hobbies](https://www.ausdropship.com.au/category/toys-hobbies): Wholesale toys, games and hobby products
+
+## Travel
+- [Luggage](https://www.ausdropship.com.au/category/luggage): Wholesale luggage, suitcases and travel bags
+- [Tickets and Travel](https://www.ausdropship.com.au/category/tickets-travel): Wholesale travel tickets, passes and accessories
+
+## Main Pages
+- [Home](https://www.ausdropship.com.au/): Homepage and overview of the AusDropship service
+- [All Products](https://www.ausdropship.com.au/products): Full catalogue of wholesale dropship products, filterable by category, bestseller and margin
+- [Pricing](https://www.ausdropship.com.au/pricing): Distributor pricing and plans from AUD 19.90
+- [Help Centre](https://www.ausdropship.com.au/help): Guides on orders, products, plans and fulfilment
+- [About AusDropship](https://www.ausdropship.com.au/about): Company profile, legal entity, warehouses and how the service works
+- [Chinese Site](https://www.ausdropship.com.au/zh): Chinese-language version of the site
+
+## Policies
+- [Privacy Policy](https://www.ausdropship.com.au/legal/policy/privacy-policy): How customer and reseller data is handled
+- [Terms and Conditions](https://www.ausdropship.com.au/legal/policy/terms-conditions): Terms of use for the platform
+- [Return, Refund and Warranty Policy](https://www.ausdropship.com.au/legal/policy/return-refund): Returns, refunds and warranty terms under Australian Consumer Law
+
+## Optional
+- [Full LLM Context](https://www.ausdropship.com.au/llms-full.txt): Expanded plain-text context with full category and policy detail

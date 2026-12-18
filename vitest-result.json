@@ -1,0 +1,1136 @@
+{
+  "numTotalTestSuites": 44,
+  "numPassedTestSuites": 34,
+  "numFailedTestSuites": 10,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 76,
+  "numPassedTests": 65,
+  "numFailedTests": 11,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1791944238108,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "browseHistory store"
+          ],
+          "fullName": "browseHistory store records a new product visit and persists it",
+          "status": "passed",
+          "title": "records a new product visit and persists it",
+          "duration": 9.721099999999751,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "browseHistory store"
+          ],
+          "fullName": "browseHistory store increments view count and moves the product to the top on repeat visits",
+          "status": "passed",
+          "title": "increments view count and moves the product to the top on repeat visits",
+          "duration": 3.274499999999989,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "browseHistory store"
+          ],
+          "fullName": "browseHistory store removes selected records and can clear all",
+          "status": "passed",
+          "title": "removes selected records and can clear all",
+          "duration": 2.2006999999998698,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245741,
+      "endTime": 1791944245756.2007,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/stores/browseHistory.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows keeps the distributor application record rows as-is",
+          "status": "passed",
+          "title": "keeps the distributor application record rows as-is",
+          "duration": 3.1289999999999054,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows shows the remark filled in when the customer service agrees or rejects",
+          "status": "passed",
+          "title": "shows the remark filled in when the customer service agrees or rejects",
+          "duration": 0.5869999999999891,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows shows the after-sale type with the refund amount and the carrier taken from the edit snapshot",
+          "status": "passed",
+          "title": "shows the after-sale type with the refund amount and the carrier taken from the edit snapshot",
+          "duration": 0.5687000000002627,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows shows the approval comment on the approval node",
+          "status": "passed",
+          "title": "shows the approval comment on the approval node",
+          "duration": 0.2721999999998843,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows falls back to every non-empty field for historical nodes without an action",
+          "status": "passed",
+          "title": "falls back to every non-empty field for historical nodes without an action",
+          "duration": 0.2274000000002161,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildTimelineRows"
+          ],
+          "fullName": "buildTimelineRows returns nothing for an empty node",
+          "status": "passed",
+          "title": "returns nothing for an empty node",
+          "duration": 0.22830000000021755,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944246324,
+      "endTime": 1791944246329.2722,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/utils/afterSaleTimeline.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "resolveAuFreightZone"
+          ],
+          "fullName": "resolveAuFreightZone maps capital-city metro postcodes",
+          "status": "passed",
+          "title": "maps capital-city metro postcodes",
+          "duration": 1.6945999999998094,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "resolveAuFreightZone"
+          ],
+          "fullName": "resolveAuFreightZone maps regional postcodes",
+          "status": "passed",
+          "title": "maps regional postcodes",
+          "duration": 0.3375999999998385,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "resolveAuFreightZone"
+          ],
+          "fullName": "resolveAuFreightZone maps known remote postcodes first",
+          "status": "passed",
+          "title": "maps known remote postcodes first",
+          "duration": 0.1364000000003216,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "resolveAuFreightZone"
+          ],
+          "fullName": "resolveAuFreightZone rejects incomplete or non-AU values",
+          "status": "passed",
+          "title": "rejects incomplete or non-AU values",
+          "duration": 0.13610000000016953,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "quoteSkuFreight"
+          ],
+          "fullName": "quoteSkuFreight reads the matching zone amount from sku freight fields",
+          "status": "passed",
+          "title": "reads the matching zone amount from sku freight fields",
+          "duration": 0.6332999999999629,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "quoteSkuFreight"
+          ],
+          "fullName": "quoteSkuFreight returns amount null when the zone has no rate",
+          "status": "passed",
+          "title": "returns amount null when the zone has no rate",
+          "duration": 0.2207999999995991,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944248361,
+      "endTime": 1791944248365.2207,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/utils/auFreightZone.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "cartAvailability"
+          ],
+          "fullName": "cartAvailability treats saleStatus 0 as delisted",
+          "status": "passed",
+          "title": "treats saleStatus 0 as delisted",
+          "duration": 1.4751000000001113,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "cartAvailability"
+          ],
+          "fullName": "cartAvailability treats stock 0 or below as out of stock",
+          "status": "passed",
+          "title": "treats stock 0 or below as out of stock",
+          "duration": 0.5892999999998665,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "cartAvailability"
+          ],
+          "fullName": "cartAvailability resolves stock from compatible fields",
+          "status": "passed",
+          "title": "resolves stock from compatible fields",
+          "duration": 0.2300999999999931,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "cartAvailability"
+          ],
+          "fullName": "cartAvailability blocks checkout for delisted or zero-stock items",
+          "status": "passed",
+          "title": "blocks checkout for delisted or zero-stock items",
+          "duration": 0.1958999999999378,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944247257,
+      "endTime": 1791944247259.5894,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/utils/cartAvailability.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "checkPasswordPolicy"
+          ],
+          "fullName": "checkPasswordPolicy 要求 8 到 20 位，且同时包含大小写、数字和特殊字符",
+          "status": "passed",
+          "title": "要求 8 到 20 位，且同时包含大小写、数字和特殊字符",
+          "duration": 5.123700000000099,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "checkPasswordPolicy"
+          ],
+          "fullName": "checkPasswordPolicy 拒绝包含用户名、手机号或邮箱的密码",
+          "status": "passed",
+          "title": "拒绝包含用户名、手机号或邮箱的密码",
+          "duration": 2.086999999999989,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "checkPasswordPolicy"
+          ],
+          "fullName": "checkPasswordPolicy 拒绝常见弱密码并给出弱密码结论",
+          "status": "passed",
+          "title": "拒绝常见弱密码并给出弱密码结论",
+          "duration": 0.4317999999998392,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "checkPasswordPolicy"
+          ],
+          "fullName": "checkPasswordPolicy 拒绝与当前密码或本机历史密码相同的新密码",
+          "status": "passed",
+          "title": "拒绝与当前密码或本机历史密码相同的新密码",
+          "duration": 1.883100000000013,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "checkPasswordPolicy"
+          ],
+          "fullName": "checkPasswordPolicy 历史记录超过上限后不再拦截最早的一条",
+          "status": "passed",
+          "title": "历史记录超过上限后不再拦截最早的一条",
+          "duration": 8.461900000000242,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratePasswordStrength"
+          ],
+          "fullName": "ratePasswordStrength 按是否达标和长度分为弱、强、极佳",
+          "status": "passed",
+          "title": "按是否达标和长度分为弱、强、极佳",
+          "duration": 0.6376999999997679,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "generateCompliantPassword"
+          ],
+          "fullName": "generateCompliantPassword 生成的初始密码满足策略",
+          "status": "passed",
+          "title": "生成的初始密码满足策略",
+          "duration": 8.350000000000364,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944244032,
+      "endTime": 1791944244059.35,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/utils/passwordPolicy.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "toSeoSlug"
+          ],
+          "fullName": "toSeoSlug turns category names into url-safe slugs",
+          "status": "passed",
+          "title": "turns category names into url-safe slugs",
+          "duration": 1.7286999999996624,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildCategorySeoPath"
+          ],
+          "fullName": "buildCategorySeoPath uses only the category name slug",
+          "status": "passed",
+          "title": "uses only the category name slug",
+          "duration": 0.4097999999999047,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "buildCategorySeoPath"
+          ],
+          "fullName": "buildCategorySeoPath ignores numeric slug/cateCode fallbacks when a name exists",
+          "status": "passed",
+          "title": "ignores numeric slug/cateCode fallbacks when a name exists",
+          "duration": 0.19849999999996726,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "parseCategorySeoKey"
+          ],
+          "fullName": "parseCategorySeoKey reads the name slug and still accepts legacy id-slug paths",
+          "status": "passed",
+          "title": "reads the name slug and still accepts legacy id-slug paths",
+          "duration": 0.3404000000000451,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "findCategoryBySeoKey"
+          ],
+          "fullName": "findCategoryBySeoKey matches by id or slugified name",
+          "status": "passed",
+          "title": "matches by id or slugified name",
+          "duration": 0.4190000000003238,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944247710,
+      "endTime": 1791944247713.419,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/utils/seoLinks.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "useAdminServerPagination"
+          ],
+          "fullName": "useAdminServerPagination clears loading when the fetcher rejects",
+          "status": "failed",
+          "title": "clears loading when the fetcher rejects",
+          "duration": 154.27049999999963,
+          "failureMessages": [
+            "Error: expected AxiosError: Network Error { …(5) } to be Error: network error // Object.is equality\n    at _Assertion.__VITEST_REJECTS__ (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/expect/dist/index.js:1747:17)\n    at _Assertion.propertyGetter (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/chai/index.js:1570:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/chai/index.js:1659:22)\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/composables/useAdminPagination.spec.ts:37:34\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "useAdminServerPagination"
+          ],
+          "fullName": "useAdminServerPagination does not let an older response overwrite the latest response",
+          "status": "failed",
+          "title": "does not let an older response overwrite the latest response",
+          "duration": 9.451399999999921,
+          "failureMessages": [
+            "TypeError: Cannot read properties of undefined (reading 'resolve')\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/composables/useAdminPagination.spec.ts:55:21\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2955:64"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "useAdminServerPagination"
+          ],
+          "fullName": "useAdminServerPagination keeps loading until all concurrent requests complete",
+          "status": "failed",
+          "title": "keeps loading until all concurrent requests complete",
+          "duration": 8.350300000000061,
+          "failureMessages": [
+            "TypeError: Cannot read properties of undefined (reading 'reject')\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/composables/useAdminPagination.spec.ts:85:21\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2955:64"
+          ],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245695,
+      "endTime": 1791944245867.3503,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/composables/useAdminPagination.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField renders stored html as rich text and keeps formatting controls",
+          "status": "passed",
+          "title": "renders stored html as rich text and keeps formatting controls",
+          "duration": 459.45960000000014,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField edits html source and updates the preview",
+          "status": "passed",
+          "title": "edits html source and updates the preview",
+          "duration": 124.52499999999964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField replaces the editor when stored html changes",
+          "status": "passed",
+          "title": "replaces the editor when stored html changes",
+          "duration": 73.71739999999954,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField strips unsafe markup from the preview",
+          "status": "passed",
+          "title": "strips unsafe markup from the preview",
+          "duration": 51.61700000000019,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField converts html styles and rich text styles in both directions",
+          "status": "passed",
+          "title": "converts html styles and rich text styles in both directions",
+          "duration": 82.47209999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AdminRichTextField"
+          ],
+          "fullName": "AdminRichTextField provides font size, colors, save, copy, cut, superscript and subscript",
+          "status": "passed",
+          "title": "provides font size, colors, save, copy, cut, superscript and subscript",
+          "duration": 70.00789999999961,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245553,
+      "endTime": 1791944246416.0078,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/components/AdminRichTextField.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft keeps first image as main and remaining as extras, up to 17",
+          "status": "failed",
+          "title": "keeps first image as main and remaining as extras, up to 17",
+          "duration": 9.963999999999942,
+          "failureMessages": [
+            "AssertionError: expected 11 to be 17 // Object.is equality\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/productImageDraft.spec.ts:20:31\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2955:64"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft hydrates existing main and extra images without uploading",
+          "status": "passed",
+          "title": "hydrates existing main and extra images without uploading",
+          "duration": 1.856800000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft packs pending files with empty URL slots so they go out with SKU data",
+          "status": "passed",
+          "title": "packs pending files with empty URL slots so they go out with SKU data",
+          "duration": 1.353099999999813,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft uses empty main URL when the first image is a local file",
+          "status": "passed",
+          "title": "uses empty main URL when the first image is a local file",
+          "duration": 1.0506000000000313,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft sends no files when every image already has a remote URL",
+          "status": "failed",
+          "title": "sends no files when every image already has a remote URL",
+          "duration": 4.4968000000003485,
+          "failureMessages": [
+            "AssertionError: expected { …(6) } to deeply equal { …(3) }\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/productImageDraft.spec.ts:84:47\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2955:64"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "productImageDraft"
+          ],
+          "fullName": "productImageDraft revokes local blob previews on cancel without attaching files",
+          "status": "passed",
+          "title": "revokes local blob previews on cancel without attaching files",
+          "duration": 2.9726999999998043,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944241407,
+      "endTime": 1791944241428.9727,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/productImageDraft.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "prepareHtmlForEditor"
+          ],
+          "fullName": "prepareHtmlForEditor turns legacy tags into styled html the editor can keep",
+          "status": "passed",
+          "title": "turns legacy tags into styled html the editor can keep",
+          "duration": 73.53110000000015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944241628,
+      "endTime": 1791944241701.531,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/richTextStyle.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates replaces ticket variables in subject and body",
+          "status": "passed",
+          "title": "replaces ticket variables in subject and body",
+          "duration": 2.8811000000000604,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates keeps unknown template variables intact",
+          "status": "passed",
+          "title": "keeps unknown template variables intact",
+          "duration": 0.4131000000002132,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates validates recipient email",
+          "status": "passed",
+          "title": "validates recipient email",
+          "duration": 0.45269999999982247,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates merges builtin templates for distributor scene",
+          "status": "passed",
+          "title": "merges builtin templates for distributor scene",
+          "duration": 16.046499999999924,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates filters templates by problem category",
+          "status": "passed",
+          "title": "filters templates by problem category",
+          "duration": 1.0358000000001084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates infers category from distributor ticket type",
+          "status": "passed",
+          "title": "infers category from distributor ticket type",
+          "duration": 0.47479999999995925,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates keeps custom templates selectable after merge",
+          "status": "passed",
+          "title": "keeps custom templates selectable after merge",
+          "duration": 0.6969000000003689,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ticket email templates"
+          ],
+          "fullName": "ticket email templates maps remote template aliases into the reply dropdown",
+          "status": "passed",
+          "title": "maps remote template aliases into the reply dropdown",
+          "duration": 0.6023000000000138,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944244403,
+      "endTime": 1791944244425.697,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/ticket-email.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "mergeProblemCategories"
+          ],
+          "fullName": "mergeProblemCategories includes categories created in 管理分类 from remote aliases",
+          "status": "passed",
+          "title": "includes categories created in 管理分类 from remote aliases",
+          "duration": 1.6861999999998716,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944247408,
+      "endTime": 1791944247409.6863,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/utils/ticket-problem-category.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload hands the uploaded voucher to el-upload so file.response is not overwritten",
+          "status": "passed",
+          "title": "hands the uploaded voucher to el-upload so file.response is not overwritten",
+          "duration": 159.38970000000063,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload blocks submit while an upload is in flight",
+          "status": "passed",
+          "title": "blocks submit while an upload is in flight",
+          "duration": 72.8774000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload submits the voucher that was uploaded",
+          "status": "failed",
+          "title": "submits the voucher that was uploaded",
+          "duration": 57.966599999999744,
+          "failureMessages": [
+            "AssertionError: expected \"vi.fn()\" to be called 1 times, but got 0 times\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/afterSale/AfterSaleApplyDialog.spec.ts:239:37\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload does not submit when an upload failed",
+          "status": "passed",
+          "title": "does not submit when an upload failed",
+          "duration": 41.40930000000026,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload shows only the evidence slots of the selected reason, using the video first frame as the preview",
+          "status": "passed",
+          "title": "shows only the evidence slots of the selected reason, using the video first frame as the preview",
+          "duration": 62.83600000000024,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload blocks submit when the reason requires more evidence than uploaded",
+          "status": "passed",
+          "title": "blocks submit when the reason requires more evidence than uploaded",
+          "duration": 42.85500000000047,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload submits once every required evidence slot has been uploaded",
+          "status": "failed",
+          "title": "submits once every required evidence slot has been uploaded",
+          "duration": 53.389000000000124,
+          "failureMessages": [
+            "AssertionError: expected \"vi.fn()\" to be called 1 times, but got 0 times\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/afterSale/AfterSaleApplyDialog.spec.ts:315:37\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "AfterSaleApplyDialog evidence upload"
+          ],
+          "fullName": "AfterSaleApplyDialog evidence upload hides the slot add button after its image is uploaded and restores it after removal",
+          "status": "passed",
+          "title": "hides the slot add button after its image is uploaded and restores it after removal",
+          "duration": 63.252700000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944244673,
+      "endTime": 1791944245228.2527,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/afterSale/AfterSaleApplyDialog.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "FileViewer image zoom and navigation"
+          ],
+          "fullName": "FileViewer image zoom and navigation switches between files with the arrows and shows the counter",
+          "status": "passed",
+          "title": "switches between files with the arrows and shows the counter",
+          "duration": 114.77679999999964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "FileViewer image zoom and navigation"
+          ],
+          "fullName": "FileViewer image zoom and navigation zooms the image in and out and resets to the original size",
+          "status": "passed",
+          "title": "zooms the image in and out and resets to the original size",
+          "duration": 34.94600000000082,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "FileViewer image zoom and navigation"
+          ],
+          "fullName": "FileViewer image zoom and navigation resets the zoom when switching to another file",
+          "status": "passed",
+          "title": "resets the zoom when switching to another file",
+          "duration": 16.57760000000053,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "FileViewer image zoom and navigation"
+          ],
+          "fullName": "FileViewer image zoom and navigation opens on the requested index and hides navigation for a single file",
+          "status": "passed",
+          "title": "opens on the requested index and hides navigation for a single file",
+          "duration": 15.175400000000081,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944242895,
+      "endTime": 1791944243077.1753,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/file/FileViewer.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "FootprintRecommend"
+          ],
+          "fullName": "FootprintRecommend shows empty state when there is no browsing history or fallback products",
+          "status": "failed",
+          "title": "shows empty state when there is no browsing history or fallback products",
+          "duration": 37.20889999999963,
+          "failureMessages": [
+            "Error: [vitest] No \"useRoute\" export is defined on the \"vue-router\" mock. Did you forget to return it from \"vi.mock\"?\nIf you need to partially mock a module, you can use \"importOriginal\" helper inside:\n\n    at VitestMocker.createError (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)\n    at Object.get (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)\n    at setup (C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/FootprintRecommend.vue:38:15)\n    at callWithErrorHandling (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:200:19)\n    at setupStatefulComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8078:25)\n    at setupComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8040:36)\n    at mountComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5963:7)\n    at processComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5929:9)\n    at patch (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5439:11)\n    at ReactiveEffect.componentUpdateFn [as fn] (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:6077:11)"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "FootprintRecommend"
+          ],
+          "fullName": "FootprintRecommend renders recently viewed products in a horizontal track",
+          "status": "failed",
+          "title": "renders recently viewed products in a horizontal track",
+          "duration": 6.767699999999422,
+          "failureMessages": [
+            "Error: [vitest] No \"useRoute\" export is defined on the \"vue-router\" mock. Did you forget to return it from \"vi.mock\"?\nIf you need to partially mock a module, you can use \"importOriginal\" helper inside:\n\n    at VitestMocker.createError (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)\n    at Object.get (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)\n    at setup (C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/FootprintRecommend.vue:38:15)\n    at callWithErrorHandling (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:200:19)\n    at setupStatefulComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8078:25)\n    at setupComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8040:36)\n    at mountComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5963:7)\n    at processComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5929:9)\n    at patch (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5439:11)\n    at ReactiveEffect.componentUpdateFn [as fn] (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:6077:11)"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "FootprintRecommend"
+          ],
+          "fullName": "FootprintRecommend fills the row with fallback products when history is short",
+          "status": "failed",
+          "title": "fills the row with fallback products when history is short",
+          "duration": 6.268399999999929,
+          "failureMessages": [
+            "Error: [vitest] No \"useRoute\" export is defined on the \"vue-router\" mock. Did you forget to return it from \"vi.mock\"?\nIf you need to partially mock a module, you can use \"importOriginal\" helper inside:\n\n    at VitestMocker.createError (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)\n    at Object.get (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)\n    at setup (C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/FootprintRecommend.vue:38:15)\n    at callWithErrorHandling (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:200:19)\n    at setupStatefulComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8078:25)\n    at setupComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:8040:36)\n    at mountComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5963:7)\n    at processComponent (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5929:9)\n    at patch (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:5439:11)\n    at ReactiveEffect.componentUpdateFn [as fn] (C:\\Users\\User\\Desktop\\aussie_drop\\dropship_web\\node_modules\\@vue\\runtime-core\\dist\\runtime-core.cjs.js:6077:11)"
+          ],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245876,
+      "endTime": 1791944245926.2683,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/FootprintRecommend.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "HeroBanner"
+          ],
+          "fullName": "HeroBanner keeps the original copy, CTAs and benefit cards",
+          "status": "passed",
+          "title": "keeps the original copy, CTAs and benefit cards",
+          "duration": 146.76739999999972,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "HeroBanner"
+          ],
+          "fullName": "HeroBanner keeps copy and CTAs on the first slide only, with three image-only slides",
+          "status": "failed",
+          "title": "keeps copy and CTAs on the first slide only, with three image-only slides",
+          "duration": 31.690700000000106,
+          "failureMessages": [
+            "AssertionError: expected [] to have a length of 3 but got +0\n    at Proxy.<anonymous> (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/expect/dist/index.js:1389:20)\n    at Proxy.<anonymous> (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/expect/dist/index.js:1156:15)\n    at Proxy.methodWrapper (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/chai/index.js:1700:25)\n    at C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/HeroBanner.spec.ts:54:20\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///C:/Users/User/Desktop/aussie_drop/dropship_web/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20"
+          ],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245969,
+      "endTime": 1791944246147.6907,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/components/home/HeroBanner.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "MarketingCategoryPage icon upload"
+          ],
+          "fullName": "MarketingCategoryPage icon upload shows local icon upload in the edit marketing category dialog",
+          "status": "passed",
+          "title": "shows local icon upload in the edit marketing category dialog",
+          "duration": 199.1223,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245177,
+      "endTime": 1791944245376.1223,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/pages/marketing/MarketingCategoryPage.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "OrderCancellationPage list"
+          ],
+          "fullName": "OrderCancellationPage list renders status, sku summary and empty placeholders in the record list",
+          "status": "passed",
+          "title": "renders status, sku summary and empty placeholders in the record list",
+          "duration": 193.52229999999963,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944246095,
+      "endTime": 1791944246288.5222,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/pages/orders/OrderCancellationPage.spec.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "新增商品 UPC/EAN"
+          ],
+          "fullName": "新增商品 UPC/EAN 显示在 SKU 与价格之间，且为必填",
+          "status": "passed",
+          "title": "显示在 SKU 与价格之间，且为必填",
+          "duration": 1396.9703,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1791944245136,
+      "endTime": 1791944246532.9702,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Users/User/Desktop/aussie_drop/dropship_web/src/admin-console/pages/products/ProductListPage.spec.ts"
+    }
+  ]
+}

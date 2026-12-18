@@ -1,0 +1,5 @@
+export const TOKEN_KEY = 'ds_token'
+export const ADMIN_TOKEN_KEY = 'ds_m_token'
+export const ADMIN_PROFILE_KEY = 'ds_m_profile'
+export const DS_TOKEN_ID = 'ds_token_id'
+export const DS_M_TOKEN_ID = 'ds_m_token_id'

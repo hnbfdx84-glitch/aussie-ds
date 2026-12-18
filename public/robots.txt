@@ -1,0 +1,56 @@
+# robots.txt for AusDropship (https://www.ausdropship.com.au)
+
+# ── AI 爬虫（公开内容允许，私密路径与通用组一致禁止）──────────────────
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /dashboard
+Disallow: /account
+Disallow: /invoice
+Disallow: /after-sale
+Disallow: /notice
+Disallow: /user
+Disallow: /cart
+Disallow: /order
+Disallow: /skuFavorite
+Disallow: /footprint
+Disallow: /admin
+
+
+# 策略：公开营销页允许抓取；登录态页面（个人中心、购物流程、收藏/足迹）与管理后台禁止抓取
+User-agent: *
+Allow: /assets/
+Allow: /llms.txt
+Allow: /llms-full.txt
+# 个人中心：用户控制台 / 账户设置 / 账单
+Disallow: /dashboard
+Disallow: /account
+Disallow: /invoice
+Disallow:/after-sale
+Disallow:/notice
+Disallow:/user
+
+# 购物流程：购物车 / 订单列表与详情 / 支付结果
+Disallow: /cart
+Disallow: /order
+
+# 收藏中心与浏览足迹
+Disallow: /skuFavorite
+Disallow: /footprint
+
+# 管理后台
+Disallow: /admin
+
+Sitemap: https://www.ausdropship.com.au/sitemap.xml

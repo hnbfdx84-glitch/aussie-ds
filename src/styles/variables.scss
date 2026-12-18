@@ -1,0 +1,67 @@
+$primary-blue: #2826c7;
+$accent-lime: #d2ff40;
+$dark-teal: #064448;
+$footer-dark: #141b2e;
+$gradient-left: #2824af;
+$gradient-mid: #4656e4;
+$gradient-right: #5f6af7;
+
+$layout-max-width: 1472px;
+$breakpoint-tablet: 992px;
+$breakpoint-mobile: 768px;
+
+/* Typography */
+$text-primary: #1a1a1a;
+$text-secondary: #333;
+$font-sans: 'Inter', 'Futura Md BT', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+/*
+ * 三端统一字号（仅允许以下四档）
+ * 13px — 辅助 / 标签 / 次要说明
+ * 14px — 正文默认
+ * 16px — 强调 / 副标题 / 常规金额
+ * 24px — 页面标题 / 大数字 / 合计金额
+ */
+$font-size-xs: 13px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 24px;
+
+/* 价格字号映射到统一四档 */
+$font-size-price-sm: $font-size-sm; // 14 — 列表 / 卡片单价
+$font-size-price-md: $font-size-md; // 16 — 详情 / 订单金额
+$font-size-price-lg: $font-size-lg; // 24 — 合计 / 营销大数字
+
+:root {
+  --layout-max-width: #{$layout-max-width};
+  --primary-blue: #{$primary-blue};
+  --accent-lime: #{$accent-lime};
+  --dark-teal: #{$dark-teal};
+  --footer-dark: #{$footer-dark};
+  --gradient-left: #{$gradient-left};
+  --gradient-mid: #{$gradient-mid};
+  --gradient-right: #{$gradient-right};
+  --el-color-primary: #{$primary-blue};
+
+  /* Typography tokens */
+  --font-sans: #{$font-sans};
+  --text-primary: #{$text-primary};
+  --text-secondary: #{$text-secondary};
+
+  --font-size-xs: #{$font-size-xs};
+  --font-size-sm: #{$font-size-sm};
+  --font-size-md: #{$font-size-md};
+  --font-size-lg: #{$font-size-lg};
+
+  --font-size-price-sm: #{$font-size-price-sm};
+  --font-size-price-md: #{$font-size-price-md};
+  --font-size-price-lg: #{$font-size-price-lg};
+  /* 兼容旧引用：xl 统一到 lg(24) */
+  --font-size-price-xl: #{$font-size-price-lg};
+
+  /* Element Plus text alignment */
+  --el-font-family: #{$font-sans};
+  --el-font-size-base: #{$font-size-sm};
+  --el-text-color-primary: #{$text-primary};
+  --el-text-color-regular: #{$text-secondary};
+}
